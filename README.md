@@ -99,9 +99,9 @@ This project demonstrates skills in:
 
 ## 👤 Author
 
-**Ashish Chandra**
+vinay
 
 Data Analyst | Python | SQL | Power BI
 
-GitHub:
-https://github.com/Ashishchandra7
+GitHub:https://github.com/vinnu-28/
+
